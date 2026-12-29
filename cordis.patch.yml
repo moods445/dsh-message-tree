@@ -1,0 +1,5 @@
+# DSH Message Tree bundle: one Host+Client plugin row.
+- insert:
+    - id: message-tree
+      name: '@local/dsh-message-tree'
+      config: {}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Message tree",
+    "description": "A persistent, editable tree for organizing chat messages in the current Session: folders, message references and parsed reply sections, stored per Session in SQLite. Click a node to locate the original message; original chat content is never modified.",
+    "detail": "docs/DETAIL.md"
+  }
+}

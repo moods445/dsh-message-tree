@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Message tree">
+  <rect width="64" height="64" rx="14" fill="#247bbf"/>
+  <path d="M22 12v14m0 0h-8m8 0h12m-12 12v14m12-26v26m0 0h10m-10-13h6" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="22" cy="12" r="3.4" fill="#ffffff"/>
+  <circle cx="34" cy="52" r="3.4" fill="#ffffff"/>
+  <circle cx="44" cy="39" r="3" fill="#ffd479"/>
+</svg>
